@@ -1,0 +1,58 @@
+@use '../../../../../public/styles/variables.scss';
+
+#container{
+    height: 80px;
+    display: flex;
+    background-color:variables.$color-principal-claro;
+    border-radius: 15px;
+    overflow: hidden;
+    box-sizing:content-box;
+}
+
+#foto{
+    background-size:cover;
+    flex: 2;
+    width:25%;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: end;
+    gap: 5px;
+    img{
+        height:20px;
+        margin-bottom: 5px;
+        background-color: rgba(183, 255, 180, 0.897);
+        border-radius: 50px;
+        &:first-child{
+            margin-left: 5px;
+        }
+    }
+}
+
+h4{
+    font-weight: bold;
+    font-size: small;
+    margin-bottom: 5px;
+}
+
+ul li{
+    display: inline-block;
+    font-size: smaller;
+    &:not(:last-of-type)::after{
+        content:', ';
+    }
+}
+
+#detalles{
+    flex: 3;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 20px;
+}
+
+#precio{
+    text-align:end;
+    font-size: small;
+    font-weight: bold;
+}

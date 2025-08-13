@@ -1,0 +1,30 @@
+<div id="articulo-container">
+    <img id="fotoProducto" src="{{producto?.fotoUrl}}" alt="{{producto?.nombre}}">
+
+<div class="margen-chico">
+    <span>Ingredientes</span>
+    <ul>
+        <li *ngFor="let ingrediente of producto?.ingredientes">{{ingrediente}}</li>
+    </ul>
+    
+    <div class="apto-container" *ngIf="producto?.esCeliaco">
+        <img  class="apto" src="assets/icons/celiaco.png" alt="">
+        <p>Apto celiaco</p>
+    </div>
+    
+    <div class="apto-container" *ngIf="producto?.esVegano">
+        <img  class="apto" src="assets/icons/vegano.svg" alt="">
+        <p>Apto vegano</p>
+    </div>
+    
+    <label for="notas">Notas:</label>
+    <textarea name="notas"  id="notas" cols="30" rows="30"></textarea>
+    <div id="cantidad-container">
+        <label for="cantidad">Cantidad:</label>
+        <app-contador-cantidad (cantidadCambiada)="cantidad.set(1)"></app-contador-cantidad>
+    </div>
+    <button (click)="agregarAlcarrito()">Agregar al carrito</button>
+    
+</div>
+
+</div>

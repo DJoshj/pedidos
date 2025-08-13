@@ -1,0 +1,26 @@
+//importamos el css con nuestras varaiables
+@use "../../../../../public/styles/variables.scss";
+
+$altura:30px;
+
+#container{
+    display: flex;
+    justify-content: space-between;
+    width:80px;
+    height:$altura;
+    background-color: variables.$color-principal-claro;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+button{
+    border: unset;
+    font-weight:bold;
+    background-color: variables.$color-principal;
+    padding:0 10px;
+    font-size:0.9em;
+}
+
+span{
+    line-height: $altura;
+}
